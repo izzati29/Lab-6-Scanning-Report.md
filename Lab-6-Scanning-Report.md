@@ -134,7 +134,7 @@ TTL values are clues only: each router hop lowers the TTL, and different OSes ca
 
 **Solution (from Nessus):** require authorisation on the AJP connector or disable it if unused, and upgrade Tomcat to 7.0.100, 8.5.51, 9.0.31 or later.
 
-**Context:** the file has 183 result entries across 121 unique plugins (9 Critical, 7 High, 30 Medium, 6 Low, 131 Info). Nessus UI counts may differ slightly because of how it groups entries.
+**Context:** after import, Nessus (severity base CVSS v3.0) showed 1 host, 72 grouped vulnerabilities, and 183 individual results: 13 Critical, 7 High, 26 Medium, 7 Low and 130 Info. In the grouped Vulnerabilities view the Ghostcat finding sits inside the "Web Servers" family group.
 
 ## Limitations
 
@@ -182,4 +182,3 @@ TTL values are clues only: each router hop lowers the TTL, and different OSes ca
 - [NVD: CVE-2011-2523 (vsftpd 2.3.4 backdoor)](https://nvd.nist.gov/vuln/detail/CVE-2011-2523)
 - [NVD: CVE-2017-0144 (SMB / EternalBlue)](https://nvd.nist.gov/vuln/detail/CVE-2017-0144)
 - TASK W6/W7 worksheet (IKB21004 & IKB21403)
-
