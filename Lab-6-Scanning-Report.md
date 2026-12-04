@@ -172,7 +172,7 @@ TTL values are clues only: each router hop lowers the TTL, and different OSes ca
 
 ### Part C — Nessus
 ![Imported summary](evidence/nessus-Imported-summary.png)
-![Ghostcat details](evidence/nessus-Ghostcat-details.png)
+![Ghostcat details](evidence/nessus-Ghostcat-Details.png)
 ![Ghostcat plugin output](evidence/nessus-Ghostcat-plugin-output.png)
 ![Ghostcat XML](evidence/nessus-ghostcat-xml.png)
 
