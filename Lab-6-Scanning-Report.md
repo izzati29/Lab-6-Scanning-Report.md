@@ -171,9 +171,9 @@ TTL values are clues only: each router hop lowers the TTL, and different OSes ca
 ![Kali ping localhost](evidence/ttl-kali-.png.png)
 
 ### Part C — Nessus
-![Imported summary](evidence/nessus-imported-summary.png)
-![Ghostcat details](evidence/nessus-ghostcat-details.png)
-![Ghostcat plugin output](evidence/nessus-ghostcat-output.png)
+![Imported summary](evidence/Importedsummary.png)
+![Ghostcat details](evidence/Ghostcatdetails.png)
+![Ghostcat plugin output](evidence/Ghostcatpluginoutput.png)
 ![Ghostcat XML](evidence/nessus-ghostcat-xml.png)
 
 ## References
