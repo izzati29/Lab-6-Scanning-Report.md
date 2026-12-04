@@ -168,6 +168,7 @@ TTL values are clues only: each router hop lowers the TTL, and different OSes ca
 
 ### Question 4 — TTL
 ![TTL examples](evidence/ttl-examples.png)
+![Kali ping localhost](evidence/ttl-kali-ping.png)
 
 ### Part C — Nessus
 ![Imported summary](evidence/nessus-imported-summary.png)
