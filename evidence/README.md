@@ -1,6 +1,6 @@
-# Screenshot checklist (nama fail mesti sama)
+# Screenshot checklist 
 
-| File | What to screenshot |
+| File |
 |---|---|
 | server-start.png | Terminal: "Serving HTTP on 0.0.0.0 port 8000" |
 | nmap-port-8000.png | `nmap -p 8000 localhost` |
