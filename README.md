@@ -1,7 +1,7 @@
 # Lab 6 — Scanning and Vulnerability Analysis
 
 **Student:** Noor Izzati Nadzirah 
-**Class / group:** *L03-B03*
+**Class / group:** *L01-B03*
 
 This repository contains my Lab 6 report on Nmap scanning, Metasploit port scanning, packet-capture analysis, and Nessus findings.
 
