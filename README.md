@@ -1,24 +1,28 @@
-Lab 6 — Scanning and Vulnerability Analysis
+# Lab 6 — Scanning and Vulnerability Analysis
 
-Student: Noor Izzati Nadzirah Binti Suratman
-Class / group: L01-B03
+**Student:** Nai *(tukar ke nama penuh)*
+**Class / group:** *(isi)*
 
 This repository contains my Lab 6 report on Nmap scanning, Metasploit port scanning, packet-capture analysis, and Nessus findings.
 
-Scope
+## Scope
 
-The active scans targeted my local Kali host at localhost (127.0.0.1). The Nessus and PCAP files were supplied for the lab and analyzed as course materials. No third-party website was scanned.
+The active scans targeted my local Kali host at `localhost` (`127.0.0.1`). The Nessus and PCAP files were supplied for the lab and analyzed as course materials. No third-party website was scanned.
 
-Key results
-Nmap found the local Python web server on 8000/tcp: (isi hasil kau sendiri, contoh state dan versi dari nmap -sV).
-Scans of ports 1–100 and 1–1000 found: (isi hasil kau sendiri). Port 8000 is outside those ranges.
-The Metasploit SYN scan: (isi hasil kau sendiri, dan bandingkan dengan Nmap).
-packet1.pcap contained ICMP traffic with a Base64 payload that decoded to SUCTF2023{ai_is_cool}.
-packet2.pcap contained an anonymous FTP session that retrieved a file with a TinyURL, leading to a cipher message that decoded to: (isi flag kau lepas decode).
-The supplied Nessus report identified the Ghostcat finding on 8009/tcp, using AJP, with CVSS 9.8 and CVE-2020-1938.
-Files
-Lab-6-Scanning-Report.md — full report and analysis
-evidence/ — screenshots
-Notes
+## Key results
+
+- Nmap found the local Python web server open on `8000/tcp`; service detection identified `(isi versi dari nmap -sV kau)`.
+- Scans of ports 1–100 and 1–1000 found `(isi port yang terbuka)` open. Port 8000 is outside those ranges.
+- The Metasploit SYN scan `(isi hasil kau, dan bandingkan dengan Nmap)`.
+- `packet1.pcap` contained ICMP traffic with a Base64 payload that decoded to `SUCTF2023{ai_is_cool}`.
+- `packet2.pcap` contained an anonymous FTP session and a cipher message that decoded to `(isi flag kau)`.
+- The supplied Nessus report identified the Ghostcat finding on `8009/tcp`, using AJP, with CVSS 9.8 and CVE-2020-1938.
+
+## Files
+
+- `Lab-6-Scanning-Report.md` — full report and analysis
+- `evidence/` — screenshots
+
+## Notes
 
 Version banners and TTL values provide clues, not definitive proof of vulnerability or operating system. Nessus findings describe the supplied scan file; they are not results of a new scan performed for this report.
